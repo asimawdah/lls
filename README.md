@@ -53,7 +53,7 @@ lls --no-color      # disable colors
 | `-d, --dirs-first` | Put directories before files |
 | `-S, --size` | Sort by size, largest first |
 | `-t, --time` | Sort by modification time, newest first |
-| `-h, --human-readable` | Use readable size units in long format |
+| `--human-readable` | Use readable size units in long format |
 | `--no-color` | Disable colors |
 | `-V, --version` | Print version |
 
