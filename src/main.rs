@@ -21,7 +21,7 @@ struct Args {
     #[arg(short='t', long)]
     time: bool,
     /// Show file sizes in human-readable units
-    #[arg(short='h', long)]
+    #[arg(long)]
     human_readable: bool,
     /// Do not use terminal colors
     #[arg(long)]
